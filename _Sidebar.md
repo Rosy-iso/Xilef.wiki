@@ -1,2 +1,2 @@
 # Classes:
-[RequiredArg](https://github.com/Felix-44/Xilef/wiki/RequiredArg)
+### [RequiredArg](https://github.com/Felix-44/Xilef/wiki/RequiredArg)
