@@ -1,5 +1,3 @@
-# _Info:_
-
 This class is used for creating the `Command` class, it has 2 main uses:
 throw an error if the defined argument is not given and show the argument when using `&help`
 
